@@ -5,7 +5,7 @@ namespace App\Models;
 use Illuminate\Database\Eloquent\Attributes\Fillable;
 use Illuminate\Database\Eloquent\Model;
 
-#[Fillable(['nama'])]
+#[Fillable(['name'])]
 class Genre extends Model
 {
     public function bukus()
